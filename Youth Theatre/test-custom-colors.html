@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Test Custom Colors</title>
+    <style>
+        @import "tailwindcss";
+        
+        @theme {
+            --color-gov-blue: #1E40AF;
+            --color-gov-light: #3B82F6;
+            --color-gov-gray: #6B7280;
+            --font-family-heading: 'Inter', system-ui, 'Segoe UI', 'Roboto', sans-serif;
+        }
+    </style>
+</head>
+<body class="p-8">
+    <h1 class="font-heading text-2xl mb-4">Custom Colors Test</h1>
+    
+    <div class="space-y-4">
+        <div class="bg-gov-blue text-white p-4 rounded">
+            bg-gov-blue - This should be blue
+        </div>
+        
+        <div class="bg-gov-light text-white p-4 rounded">
+            bg-gov-light - This should be light blue
+        </div>
+        
+        <div class="bg-gov-gray text-white p-4 rounded">
+            bg-gov-gray - This should be gray
+        </div>
+        
+        <div class="border-2 border-gov-blue p-4 rounded">
+            border-gov-blue - This should have a blue border
+        </div>
+        
+        <p class="text-gov-blue font-heading">
+            text-gov-blue with font-heading - This should be blue text with Inter font
+        </p>
+    </div>
+</body>
+</html>
